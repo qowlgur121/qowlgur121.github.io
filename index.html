@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://qowlgur121.github.io/img/og.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{--ink:#191f28;--ink2:#333d4b;--g1:#4e5968;--g2:#6b7684;--g3:#8b95a1;--line:#e5e8eb;--soft:#f2f4f6;--bg:#f9fafb;--acc:#0066cc}
+:root{--ink:#191f28;--ink2:#333d4b;--g1:#4e5968;--g2:#6b7684;--g3:#8b95a1;--line:#e5e8eb;--soft:#f2f4f6;--bg:#f9fafb;--acc:#2b59d9}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo",sans-serif;color:var(--ink);line-height:1.65;letter-spacing:-0.012em;word-break:keep-all;-webkit-font-smoothing:antialiased}
@@ -82,20 +82,27 @@ footer b{color:var(--ink);font-size:22px;display:block;margin-bottom:8px}
  h1{font-size:36px} .hero,.proj,.ps,.grid2,.other{grid-template-columns:1fr} .hero img{width:140px;height:182px;order:-1}
  .stats{grid-template-columns:1fr 1fr} nav .links{display:none} header{padding:56px 0 40px} section{padding:64px 0}
 }
+.hero{grid-template-columns:minmax(0,620px)}
+.top{position:relative;background:#f3f5fa;overflow:hidden;padding:120px 0 112px}.top canvas{position:absolute;inset:0;width:100%;height:100%}.top .wrap{position:relative;pointer-events:none}.top a{pointer-events:auto}
+.top h1{font-size:60px}.top .lead{max-width:560px}.top h1 span{color:inherit}.top .eyebrow{color:#5f6d85}.top .btn-s{background:#fff}
+a:focus-visible{outline:3px solid #2b59d9;outline-offset:3px;border-radius:8px}
+.me{display:flex;gap:28px;align-items:center;margin-bottom:40px}.me img{width:112px;height:146px;object-fit:cover;border-radius:16px}.me h2{margin:0}
+.shot.flat{padding:0;background:none}.shot.flat img{border:0;border-radius:16px;width:100%;display:block}
+.proj.wide{grid-template-columns:1fr;gap:28px}.proj.wide .shot{order:-1}.proj.wide>div:first-child{display:grid;grid-template-columns:1fr 1.35fr;column-gap:48px;align-content:start}.proj.wide .tag,.proj.wide h3,.proj.wide .meta,.proj.wide .stack{grid-column:1}.proj.wide p{grid-column:2}.proj.wide .txt{grid-column:2;grid-row:1/6}
+@media (max-width:820px){.top{padding:72px 0 64px}.top .lead{font-size:17px}.top h1{font-size:38px}.top canvas{opacity:.2}.proj.wide>div:first-child{display:block}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><b>배지혁</b><div class="links"><a href="#projects">프로젝트</a><a href="#problems">문제 해결</a><a href="#about">소개</a><a href="resume.pdf">이력서</a></div></div></nav>
 
-<header><div class="wrap">
+<header class="top"><canvas id="g" role="img" aria-label="매일 쓰는 지식 그래프의 실제 모양. 점은 기록 하나, 선은 서로를 가리키는 근거"></canvas><div class="wrap">
   <div class="hero">
     <div>
-      <div class="eyebrow">AI 에이전트 서비스 개발과 운영</div>
-      <h1>판매자 40곳이 넘는 시장에서<br>AI 에이전트와 데이터로<br><span>하루 1,378건</span>까지 키웠습니다.</h1>
-      <p class="lead">AI를 실제 업무에 붙여 현장에서 돌아가는 서비스로 만듭니다. 지금은 바이코에서 국립공원공단 한려해상국립공원동부사무소의 탐방로 조망 수목 검토 웹서비스를 시범운영하고 있습니다. 판매 운영에서는 가격과 광고 실험을 AI 에이전트에게 맡기고 돈이 나가는 처리는 정해진 코드만 하도록 나눴습니다. 첫날 20건이던 주문을 6일째 하루 1,378건까지 키웠고 그날 추적한 경쟁 상품 판매의 70% 이상을 가져왔습니다.</p>
+      <div class="eyebrow">AI 플랫폼 개발과 운영</div>
+      <h1>온톨로지와 AI 에이전트로<br><span>현장에서 돌아가는</span><br>플랫폼을 만듭니다.</h1>
+      <p class="lead">지금은 바이코에서 국립공원공단의 AI 수목 경관 플랫폼을 시범운영하고 전사 AX 플랫폼 Atlas를 개발하고 있습니다. 판매자 40곳이 넘는 시장에서는 AI 에이전트로 시장을 읽으며 하루 주문을 20건에서 1,378건까지 키웠습니다.</p>
       <div class="btns"><a class="btn-p" href="portfolio.pdf">포트폴리오 PDF</a><a class="btn-s" href="resume.pdf">이력서 PDF</a><a class="btn-s" href="https://github.com/qowlgur121">GitHub</a></div>
     </div>
-    <img src="img/photo.jpg" alt="배지혁 사진">
   </div>
 </div></header>
 
@@ -103,13 +110,25 @@ footer b{color:var(--ink);font-size:22px;display:block;margin-bottom:8px}
   <div class="sec-t">프로젝트</div>
   <h2>주요 프로젝트</h2>
 
+  <div class="proj wide">
+    <div>
+      <div class="tag">2026.12 ~ 현재, 바이코</div>
+      <h3>Atlas, 온톨로지 기반 전사 AX 플랫폼</h3>
+      <div class="meta">개발 중</div>
+      <div class="txt"><p>회사의 일은 대화와 메일과 문서에 흩어져 있고 왜 그렇게 정했는지는 사람 머리에만 남습니다. 전사 데이터를 하나의 온톨로지로 묶어 AI가 근거와 함께 답하고 사람이 정한 것만 반영하는 플랫폼을 기획하고 개발하고 있습니다.</p>
+      <p>확정된 값은 온톨로지에서 답하고 맥락은 원문 검색으로 보완하는 OAG와 RAG 결합 구조를 만들고 있습니다. 답은 주장 단위로 원문과 대조하고 중요한 변경은 사람이 확정해야 반영되며 이력이 남습니다.</p></div>
+      <div class="stack"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>React</span><span>TypeScript</span><span>MCP</span></div>
+    </div>
+    <div class="shot flat"><img src="img/atlas.png" alt="고객 메일, 회의, 계약서의 원문이 온톨로지로 이어지고 사람이 확정하는 그림. 이름과 날짜는 지어낸 예시"></div>
+  </div>
+
   <div class="proj has-feat">
     <div>
       <div class="tag">2026.11 ~, 바이코, 국립공원공단 한려해상국립공원동부사무소</div>
-      <h3>탐방로 조망 수목 검토 웹서비스</h3>
+      <h3>국립공원 AI 수목 경관 의사결정 플랫폼</h3>
       <div class="meta">시범운영 중</div>
-      <p>탐방로 전망을 가리는 나무를 정비하려면 담당자가 현장 사진과 나무 조사표, 보존 기준을 함께 놓고 어느 나무를 베고 어느 나무는 가지만 칠지 검토해야 합니다. 사진과 조사표를 넣으면 근원직경 기준 판정, 정비 뒤 예상 모습, 결재 보고서가 한 지점 안에서 이어지는 웹서비스를 만들어 운영 서버에 올렸습니다.</p>
-      <p>발주기관 담당자의 요청과 사용 의견을 받아 화면과 기능을 정했고 검수와 서버 배포, 운영을 맡았습니다. 담당자가 실제 지점 사진으로 써 보고 보낸 의견을 반영해 판을 올리고 있으며 판정과 보고서는 자동 시험 624개와 CI로 확인합니다.</p>
+      <p>사진 한 장을 넣으면 정비할 나무를 가려내고 정비 뒤 풍경을 보여 주며 결재 보고서까지 만드는 공공 AI 서비스입니다. 0에서 만들어 시범운영까지 이끌고 있습니다.</p>
+      <p>수종 모델은 현장 99그루로 검증해 Top-3 정확도를 39%에서 83%로 끌어올렸습니다.</p>
       <div class="stack"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>PyTorch</span><span>SAM 3</span><span>BioCLIP</span><span>네이버 클라우드</span></div>
     </div>
     <div class="shot"><img src="img/hanrye_pick.jpg" alt="사진에서 나무를 골라 조치를 정하는 화면"></div>
@@ -122,26 +141,26 @@ footer b{color:var(--ink);font-size:22px;display:block;margin-bottom:8px}
 
   <div class="proj">
     <div>
-      <div class="tag">2026.09 ~ 10, 개인</div>
-      <h3>판매 운영 자동화와 AI 에이전트 운영</h3>
-      <div class="meta">기획부터 운영까지 직접, 핵심 로직 공개 예제 <a href="https://github.com/qowlgur121/order-fulfillment-guard">order-fulfillment-guard</a> (재현 테스트 포함)</div>
-      <p>결제 확인부터 공급처 발주, 고객 발송, 매시간 대사까지 정해진 코드로 이어지는 주문 파이프라인을 만들고 혼자 운영했습니다. 하루 1,000건이 넘는 주문을 한 사람이 감당하도록 판단이 필요한 일만 사람에게 올라오고 나머지는 근거에 따라 자동으로 돌게 했습니다.</p>
-      <p>돈이 나가는 처리는 규칙으로 고정했습니다. 응답이 끊겨 결과를 모르는 주문은 재구매하지 않고 보류한 뒤 공급처 이력과 정확히 1건이 맞을 때만 확정했고 같은 주문의 중복 처리는 DB 제약과 조건부 갱신으로 막았습니다. AI 점검 에이전트는 상태를 읽고 보고하며 허용 목록의 조치만 실행합니다.</p>
-      <div class="stack"><span>Python</span><span>SQLite</span><span>Oracle Cloud</span><span>systemd</span><span>판매 채널 주문 API</span></div>
+      <div class="tag">2026.02 ~ 현재 &nbsp;개인 프로젝트</div>
+      <h3>ONTOS, 멀티 에이전트를 위한 온톨로지 &amp; 컨텍스트 OS</h3>
+      <div class="meta">여러 AI 에이전트가 같은 사실과 규칙 위에서 일하게 하는 계층, 매일 사용</div>
+      <p>AI 에이전트가 늘어날수록 서로 다른 사실을 보고 서로의 작업을 덮어씁니다. 에이전트를 더 만드는 대신 멀티 도메인 데이터를 하나의 지식 그래프로 묶고 요청마다 필요한 사실과 규칙과 맥락만 조립해 전달하는 Context Compiler를 두었습니다.</p>
+      <p>사람의 말과 검증된 원본과 AI 추론을 출처로 구분해 추론이 사실로 굳지 못하게 했습니다. 버전 비교와 사전 검증을 통과한 변경만 기록하고 이력 전체를 백업해 실제 복구로 확인합니다. AI 도구를 바꿔도 기억과 규칙이 그대로 이어집니다.</p>
+      <div class="stack"><span>Python</span><span>Git</span><span>JSON</span></div>
     </div>
-    <div class="shot"><img src="img/store_orders.png" alt="판매자센터 주문 목록"></div>
+    <div class="shot flat"><img src="img/ontos.png" alt="사람의 말과 원본과 AI 추론이 하나의 지식 그래프로 모이고 필요한 맥락만 조립해 에이전트에 전달하며 바뀐 것은 검증을 지나 돌아오는 구조도"></div>
   </div>
 
   <div class="proj">
     <div>
-      <div class="tag">2026.02 ~ 현재 &nbsp;개인 프로젝트</div>
-      <h3>JH Agent OS, AI 코딩 에이전트 공유 계층</h3>
-      <div class="meta">여러 AI 코딩 에이전트가 같은 정본과 규칙을 쓰게 하는 층</div>
-      <p>AI 코딩 에이전트를 여러 개 동시에 쓰면 각자 다른 파일을 읽고 같은 규칙을 따로 기억하며 서로의 작업을 덮어씁니다. 에이전트를 더 만드는 대신 에이전트들이 함께 쓰는 사실, 규칙, 쓰기 경로를 한 곳에 두는 기준을 정했습니다. 현재 사실은 도메인마다 한 곳에만 두고 요청마다 필요한 사실과 근거만 골라 묶어 에이전트에게 전달합니다.</p>
-      <p>잠금, 이전 버전 해시 비교, 사전 검증을 통과한 변경만 기록해 동시 세션이 서로의 작업을 조용히 덮어쓰지 못하게 했습니다. 기록마다 사람의 말인지 AI의 추론인지 출처를 남겨 AI 추론이 사실로 굳지 못하게 했습니다. 이력 전체는 번들로 백업하고 실제 복구로 확인합니다.</p>
-      <div class="stack"><span>Python</span><span>Git</span><span>JSON</span></div>
+      <div class="tag">2026.09 ~ 10, 개인</div>
+      <h3>Agentic Commerce, AI 에이전트 기반 커머스 플랫폼</h3>
+      <div class="meta">기획부터 운영까지 직접, 핵심 로직 공개 예제 <a href="https://github.com/qowlgur121/order-fulfillment-guard">order-fulfillment-guard</a> (재현 테스트 포함)</div>
+      <p>판매자 40곳이 넘는 시장에 가장 늦게 들어갔습니다. 시장 점검과 가격 후보와 광고 시간 실험은 정한 범위 안에서 AI 에이전트에게 맡기고 경쟁 상품의 공개 가격과 광고 순위와 구매 수를 매시간 모아 판단했습니다. 첫날 20건이던 주문은 6일째 하루 1,378건이 됐고 그날 추적한 경쟁 상품 판매의 70% 이상을 가져왔습니다.</p>
+      <p>결제 확인부터 발주와 발송과 정산 확인까지 돈이 나가는 처리는 정해진 코드로 고정했습니다. 응답이 끊겨 결과를 모르는 주문은 재구매하지 않고 보류한 뒤 공급처 이력과 정확히 1건이 맞을 때만 확정했고 같은 주문의 중복 처리는 DB 제약과 조건부 갱신으로 막았습니다. AI 점검 에이전트는 상태를 읽고 보고하며 허용 목록의 조치만 실행합니다.</p>
+      <div class="stack"><span>Python</span><span>SQLite</span><span>Oracle Cloud</span><span>systemd</span><span>판매 채널 주문 API</span></div>
     </div>
-    <div class="shot"><img src="img/jh_agent_os.png" alt="에이전트 요청이 맥락 묶음, 정본, 검증 게이트를 거쳐 기록되는 구조"></div>
+    <div><div class="shot flat"><img src="img/commerce.png" alt="AI 에이전트는 시장을 읽고 제안하고 정해진 코드는 거래를 처리하고 사람은 한도와 정지를 정하는 그림"></div><div class="shot" style="margin-top:14px;display:block"><img src="img/store_orders.png" alt="실제 판매 화면의 주문 목록 2,478건" style="width:100%;height:210px;object-fit:cover;object-position:0 0"><div class="cond" style="margin-top:10px">실제 판매 화면, 주문 2,478건. 주문번호와 구매자 정보는 가렸습니다</div></div></div>
   </div>
 
   <div class="proj">
@@ -175,7 +194,7 @@ footer b{color:var(--ink);font-size:22px;display:block;margin-bottom:8px}
 
   <div class="ps">
     <div class="fig"><img src="img/ps1.svg" alt="처리 순서 그림"></div>
-    <div><div class="tag">주문 자동화</div><h3>주문 처리 중 공급처 응답을 알 수 없을 때 생기는 이중 구매 위험 차단</h3>
+    <div><div class="tag">Agentic Commerce</div><h3>주문 처리 중 공급처 응답을 알 수 없을 때 생기는 이중 구매 위험 차단</h3>
       <div class="blk"><b>문제</b><p>공급처가 5xx나 네트워크 오류를 주면 구매가 됐는지 알 수 없었습니다. 재시도하면 이미 결제된 구매를 한 번 더 할 수 있었습니다.</p></div>
       <div class="blk"><b>검토한 방법</b><p class="opt">재시도 → 이중 구매 위험<br>실패 처리 → 이미 산 상품을 버리고 손님은 못 받음<br><strong>채택</strong> 결과를 모르는 상태로 보류한 뒤 공급처 이력과 대조</p></div>
       <div class="blk"><b>해결</b><p>결과를 모르는 주문은 다시 사지 않고 보류한 뒤 공급처 주문 이력에서 정확히 1건이 맞을 때만 복구했습니다. 중복 처리는 주문번호 UNIQUE와 조건부 UPDATE로 DB가 막게 했습니다. 0건이거나 여러 건이면 사람 검토로 넘겼습니다.</p><p>대신 결과를 모르는 주문은 처리가 몇 분 늦어집니다. 늦는 것보다 두 번 사는 쪽이 훨씬 비싸다고 판단했습니다.</p></div>
@@ -185,19 +204,11 @@ footer b{color:var(--ink);font-size:22px;display:block;margin-bottom:8px}
 
 
   <div class="ps" style="grid-template-columns:1fr">
-    <div><div class="tag">주문 자동화</div><h3>AI 에이전트에게 감시는 맡기고 되돌릴 수 없는 권한은 주지 않았습니다</h3>
+    <div><div class="tag">Agentic Commerce</div><h3>AI 에이전트에게 감시는 맡기고 되돌릴 수 없는 권한은 주지 않았습니다</h3>
       <div class="blk"><b>문제</b><p>혼자 24시간 지켜볼 수 없어 AI 점검 에이전트를 붙였습니다. 하지만 돈이 걸린 일이라 에이전트가 잘못 판단하면 되돌릴 수 없는 손해가 납니다.</p></div>
       <div class="blk"><b>검토한 방법</b><p class="opt">에이전트가 처리까지 → 같은 상황에서도 매번 다르게 판단할 수 있음<br>사람이 모든 주문 확인 → 하루 1,000건 넘게 오면 감당 불가<br><strong>채택</strong> 처리는 코드, 감시는 에이전트, 돈과 한도는 사람</p></div>
       <div class="blk"><b>해결</b><p>에이전트가 할 수 있는 조치를 허용 목록으로 정해 재구매, 코드 할당, 고객 발송을 막고 규칙으로 되는 일에는 AI를 부르지 않았습니다. 처리 상한은 정상 판매가 확인될 때만 늘어나고 전역 정지 스위치와 비축 수량 상한을 두었습니다.</p></div>
       <div class="blk"><b>결과</b><p>에이전트는 상태를 읽고 보고하며 가격, 광고는 미리 정한 범위 안에서만 조정하고 되돌릴 수 없는 조치는 정해진 코드 규칙과 제 결정으로만 실행됩니다.</p></div>
-    </div>
-  </div>
-
-  <div class="ps" style="grid-template-columns:1fr">
-    <div><div class="tag">주문 자동화</div><h3>외부 시스템의 '모름'을 실패로 처리하지 않고 고객에게 나가는 자동화를 멈췄습니다</h3>
-      <div class="blk"><b>문제</b><p>외부 API는 성공과 실패 말고 아직 모름을 돌려줄 때가 있습니다. 이것을 실패로 읽으면 같은 것을 다시 보내고 확실한 실패를 모름으로 읽으면 처리해야 할 주문이 멈춥니다. 둘 다 실제 판매 중에 일어났습니다.</p></div>
-      <div class="blk"><b>해결</b><p>외부 결과를 성공, 확실한 실패, 결과 모름 셋으로 나누고 모름은 다시 실행하지 않고 외부 기록과 대조해 확정하게 했습니다. 고객에게 나가는 행위(다시 보내기, 다시 사기)는 감지와 알림까지만 자동으로 두고 실행은 사람이 합니다. 고객 식별도 결제 시각과 채팅 시각의 차이로 추정하던 방식을 버리고 확인된 전화번호로만 연결하되 번호는 원문 대신 해시로만 저장했습니다.</p></div>
-      <div class="blk"><b>결과</b><p>두 사고는 같은 상황을 재현하는 회귀 테스트로 남겼고 두 고객이 같은 초에 주문하는 상황도 테스트로 재현해 각자 자기 주문만 받는 것을 확인했습니다.</p></div>
     </div>
   </div>
 
@@ -233,30 +244,33 @@ footer b{color:var(--ink);font-size:22px;display:block;margin-bottom:8px}
 
 <section id="about"><div class="wrap">
   <div class="sec-t">소개</div>
-  <h2>학력, 경력, 기술</h2>
+  <div class="me"><img src="img/photo.jpg" alt="배지혁 사진"><h2>학력, 경력, 기술</h2></div>
   <div class="grid2">
     <table>
+      <tr><td>경력</td><td>바이코, AI 서비스 기획과 개발, 2026.11 ~ 현재</td></tr>
       <tr><td>학력</td><td>전북대학교 컴퓨터공학부, 2022.03 ~ 2026.02</td></tr>
       <tr><td>현장실습</td><td>(주)텔로스 백엔드 개발 현장실습, 2025.07(1개월). 사내 직원 로그인과 권한, 좌석 관리, 출입 기록 연동 웹 서비스 백엔드. 회사 서버 배포</td></tr>
       <tr><td>수상</td><td>작품경진대회 은상, 캡스톤디자인 우수상, 전북특별자치도사회서비스원 표창</td></tr>
       <tr><td>자격증</td><td>정보처리기사, SQLD, ADsP</td></tr>
     </table>
     <table>
+      <tr><td>온톨로지, RAG, MCP</td><td>Atlas, ONTOS, OpenContext</td></tr>
+      <tr><td>SAM 3, BioCLIP</td><td>국립공원 플랫폼의 경계 인식과 수종 후보 추정</td></tr>
       <tr><td>Java</td><td>현장실습, OpenContext 백엔드</td></tr>
       <tr><td>Spring Boot</td><td>현장실습 출입 판정 배치, OpenContext 검색 API</td></tr>
       <tr><td>Python, SQLite</td><td>주문 처리 서버(결정적 파이프라인, 상태 전이, 재현 테스트)</td></tr>
-      <tr><td>FastAPI</td><td>복지 AI 챗봇 백엔드</td></tr>
+      <tr><td>FastAPI</td><td>국립공원 플랫폼, Atlas, 복지 AI 챗봇 백엔드</td></tr>
       <tr><td>PostgreSQL</td><td>pgvector 벡터 검색</td></tr>
       <tr><td>Docker, Linux</td><td>Docker Compose 배포(OpenContext, 복지 챗봇, 현장실습), systemd 타이머, 서비스 전용 계정으로 주문 서버 운영</td></tr>
     </table>
   </div>
   <div style="margin-top:56px" class="sec-t">그 밖의 프로젝트</div>
   <div class="other">
-    <div><b>JeonjuEats</b><span style="color:var(--g3);font-size:14px">, 2025.05 ~ 06, 1인</span><p>고객용과 점주용 앱을 나눈 지역 배달 플랫폼. AWS EC2와 GitHub Actions로 배포했습니다.</p></div>
+    <div><b>JeonjuEats</b><span style="color:var(--g3);font-size:14px">, 2025.05 ~ 06</span><p>고객용과 점주용 앱을 나눈 지역 배달 플랫폼. AWS EC2와 GitHub Actions로 배포했습니다.</p></div>
     <div><b>Calelog</b><span style="color:var(--g3);font-size:14px">, 2025.06, 4인 팀</span><p>일정 기록에서 활동일지 Excel을 자동으로 만드는 서비스. 백엔드와 배포를 맡았습니다.</p></div>
   </div>
 </div></section>
 
 <footer><div class="wrap"><b>배지혁</b>qowlgur121@gmail.com &nbsp;, &nbsp; <a href="https://github.com/qowlgur121">github.com/qowlgur121</a></div></footer>
-</body>
+<script src="graph.js"></script></body>
 </html>
